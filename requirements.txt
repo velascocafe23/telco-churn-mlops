@@ -7,7 +7,7 @@
 streamlit>=1.64
 pandas>=3.0
 numpy>=2.5.5
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 pyarrow>=25.0
 joblib>=1.6
 pandera>=0.33
